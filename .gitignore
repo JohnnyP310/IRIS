@@ -2,6 +2,12 @@
 
 # dependencies
 node_modules/
+.python/
+.venv/
+python-installer.exe
+cloudflared.exe
+*.pt
+__pycache__/
 
 # Expo
 .expo/
