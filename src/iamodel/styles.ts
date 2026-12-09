@@ -1,7 +1,7 @@
 import { StyleSheet } from "react-native";
 
 export const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: "#07110f", paddingHorizontal: 22, paddingTop: 58, paddingBottom: 30 },
+  screen: { flex: 1, backgroundColor: "#07110f", paddingHorizontal: 22 },
   permission: { flex: 1, backgroundColor: "#07110f", alignItems: "center", justifyContent: "center", padding: 28, gap: 20 },
   header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginBottom: 22 },
   brand: { color: "#e8fff6", fontSize: 29, fontWeight: "800", letterSpacing: 4 },
